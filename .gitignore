@@ -1,0 +1,11 @@
+node_modules/
+vendor/
+dist/
+.env
+.env.*
+!.env.example
+.laravel-skeleton/
+.phpunit.result.cache
+storage/*.key
+*.log
+.DS_Store
